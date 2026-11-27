@@ -1,0 +1,30 @@
+# 玩家客户端语言不在下列文案里时，用 locale-default 指定的语言回退。
+# 所有文本支持 MiniMessage 标签（颜色如 <red> <white> <green> <aqua>）。
+# 占位符：{x} {y} {z} 为游商所在方块坐标，{world} 为 Bukkit 世界名。
+
+locale-default: en
+
+# 聊天栏广播（模板设为空字符串则关闭该通道）。
+chat:
+  zh: "<red>游商出现！</red> <white>坐标为</white> <green>{x}, {y}, {z}</green><white>（世界 </white><aqua>{world}</aqua><white>）</white>"
+  en: "<red>Wandering Trader!</red> <white>Spotted at</white> <green>{x}, {y}, {z}</green><white> (world </white><aqua>{world}</aqua><white>)</white>"
+
+# 全屏标题：淡入 fade-in-seconds，停留 duration-seconds 后自动消失（淡出 fade-out-seconds）。
+title:
+  fade-in-seconds: 0.5
+  duration-seconds: 3
+  fade-out-seconds: 1
+  main:
+    zh: "<red>游商出现！</red>"
+    en: "<red>Wandering Trader!</red>"
+  sub:
+    zh: "<white>坐标为</white> <green>{x}, {y}, {z}</green><white>（世界 </white><aqua>{world}</aqua><white>）</white>"
+    en: "<white>Coords:</white> <green>{x}, {y}, {z}</green><white> (world </white><aqua>{world}</aqua><white>)</white>"
+
+# 提示音：在每个玩家自身位置播放，全服无论距离都能听到。
+# name 为音效 ID（默认紫水晶铃声），可在 Minecraft wiki 音效页换其他音效。
+sound:
+  enabled: true
+  name: "block.amethyst_block.chime"
+  volume: 1.0
+  pitch: 1.0

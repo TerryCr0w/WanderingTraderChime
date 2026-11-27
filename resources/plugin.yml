@@ -1,0 +1,5 @@
+name: WanderingTraderChime
+version: 1.0.0
+main: WanderingTraderChime
+api-version: '26.2'
+description: Broadcasts the wandering trader spawn location to all players.
