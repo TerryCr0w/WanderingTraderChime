@@ -67,3 +67,10 @@ A Paper plugin that announces wandering trader spawns: every online player gets 
 | `node build.cjs deploy` | 编译并把 jar 复制到服务端 `plugins/`（需重启加载） |
 
 > `build/`（编译中间产物）和 `dist/`（成品 jar）均可由上述命令重建，已在 `.gitignore` 中忽略，不入库。
+
+---
+
+## 许可 License
+
+本项目采用 [MIT License](LICENSE) 开源。可自由使用、修改、分发，保留版权声明即可。
+This project is licensed under the [MIT License](LICENSE).
